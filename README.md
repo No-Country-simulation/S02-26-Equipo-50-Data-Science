@@ -237,7 +237,7 @@ Consulta la [guia completa](./USER_GUIDE.md) para instrucciones detalladas sobre
 
 - [Ezequiel Pacheco](https://github.com/EzePacheco) | [LinkedIn](https://www.linkedin.com/in/ezepacheco-dev/) - Fullstack Lead
 - [Estrella Cruz Ulloa](https://github.com/estrellacruzulloa) | [LinkedIn](https://www.linkedin.com/in/estrella-cruz-ulloa-102708275/) - Data & Frontend Developer
-- [Nelson Alexander Borbor Diaz](https://github.com/NelsonBorbor98) - Data & Fullstack Developer
+- [Nelson Alexander Borbor Diaz](https://github.com/NelsonBorbor98) | [LinkedIn](https://www.linkedin.com/in/nelson-borbor-diaz/) - Data & Fullstack Developer
 - [Jose Ardilez Ugaz](https://github.com/JoseloArdiles) | [LinkedIn](https://www.linkedin.com/in/joselo-ardiles-ugaz/) - Data Scientist & Frontend Developer
 - [Daniel Lara](https://github.com/Sts87) | [LinkedIn](https://www.linkedin.com/in/daniel-lara-mendoza/) - Data Scientist & Backend Developer
 
